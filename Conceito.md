@@ -11,4 +11,3 @@ O propósito deste projeto é ser uma plataforma online para conectar a FATEC co
 O tempo disponível para se dedicar ao projeto por parte dos alunos era curto, o que resultou numa primeira versão com um código deixando a desejar e uma grande complexidade para compreendimento, principalmente na parte do front-end, que antes estava misturado no mesmo projeto com a API.
 
 Além disso, na época da criação da primeira versão do projeto, os alunos não possuiam muito conhecimento em Java, o que resultou em um código mal implementado, o que poderia causar muitos bugs e dificultaria a manutenção do projeto futuramente.
-----------
