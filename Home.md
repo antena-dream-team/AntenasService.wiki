@@ -14,4 +14,5 @@ Para conferir o front-end do Antenas, visite o repositório [Antenas Client](htt
 3. DevOps
 
     3.1 CircleCI (CI/CD)
+
     3.2 Sonar (Análise de Código)
