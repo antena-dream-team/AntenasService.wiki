@@ -11,8 +11,16 @@ Para conferir o front-end do Antenas, visite o repositório [Antenas Client](htt
 2. Spring Boot
 
 
-3. DevOps
+3. [DevOps](https://github.com/antena-dream-team/AntenasService/wiki/Devops)
 
-    3.1 CircleCI (CI/CD)
+    3.1 [CircleCI (CI/CD)](https://github.com/antena-dream-team/AntenasService/wiki/Devops#circleci)
 
-    3.2 Sonar (Análise de Código)
+    3.2 [Sonar (Análise de Código)](https://github.com/antena-dream-team/AntenasService/wiki/Devops#sonarcloud)
+
+    3.3 [Testes unitários](https://github.com/antena-dream-team/AntenasService/wiki/Devops#testes-unit%C3%A1rios)
+
+    3.4 [Continuous Integration](https://github.com/antena-dream-team/AntenasService/wiki/Devops#ci)
+
+    3.5 [Continuous Delivery](https://github.com/antena-dream-team/AntenasService/wiki/Devops#cd)
+
+    3.6 [Comunicação do Time](https://github.com/antena-dream-team/AntenasService/wiki/Devops#feedback-em-tempo-real-para-o-time-com-telegram--circleci)
