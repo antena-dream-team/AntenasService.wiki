@@ -38,3 +38,5 @@ O CircleCI provê integração nativa e de alta qualidade com o Slack, entretant
  
 É necessário configurar algumas variáveis de ambiente no CircleCi, como TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_TOKEN, informações sobre criação de bots no telegram podem ser achadas na [documentação oficial](https://core.telegram.org/bots).
 
+![Pipeline - build realizado com sucesso, deploy falhou](https://media.discordapp.net/attachments/714585106999935116/715751049230549022/Screenshot_from_2020-05-28_23.16.12.png?width=468&height=410)
+
