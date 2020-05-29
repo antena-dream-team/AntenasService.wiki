@@ -2,7 +2,7 @@
 
 ## CircleCI
 
-## SonarQube
+## SonarCloud
 
 ## CI
 
