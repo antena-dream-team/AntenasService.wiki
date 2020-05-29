@@ -11,13 +11,23 @@ O arquivo de configuração do projeto se encontra dentro da pasta .circleci/con
 ## Testes unitários
 
 ## CI
-Para o Continuous Integration, o CircleCI realiza o build a cada commit na master, para cada alteração feita na branch default (master), o pipeline:
+No continuous Integration CircleCI realiza o build a cada commit na master, para cada alteração feita na branch default (master), o pipeline:
 * roda os testes
 
 * executa o build do projeto
 
 * builda uma Docker Image do projeto e disponibiliza a latest image no DokcerHub
+
 ## CD
+O continuous delivery ainda está sendo evoluido no pipeline. A cloud escolhida foi Amazon Web Services por ser o player mais adotado pelo mercado. Possuí documentação amplamente extensa e enorme comunidade.
+Após job de build ser executado com sucesso pelo CircleCi, com a latest image já atualizada no DockerHub, o job de publish aws é iniciado. 
+
+* CircleCI executa acesso SSH na máquina AWS que deve ser previamente provisionada.
+
+* Clona-se o repositório [AnteasInfra](https://github.com/antena-dream-team/AntenaInfra) e o comando docker-compose up --build é executado. 
+
+
+_*Por momento a infra está baseada em docker-compose, mas futuramente planeja-se evoluir para docker swarm para  orquestração mais robusta._
 
 ## Feedback em tempo real para o Time com Telegram + CircleCI
 
