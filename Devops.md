@@ -30,4 +30,11 @@ Após job de build ser executado com sucesso pelo CircleCi, com a latest image j
 _*Por momento a infra está baseada em docker-compose, mas futuramente planeja-se evoluir para docker swarm para  orquestração mais robusta._
 
 ## Feedback em tempo real para o Time com Telegram + CircleCI
+O CircleCI provê integração nativa e de alta qualidade com o Slack, entretanto pelo time usar mais Telegram para se comunicar, o feedback em tempo real é executado no Telegram. Duas orbs foram usadas para isso no CircleCI:
+
+* telegram: uniqueck/telegram-orb@0.0.1: Notifica quando o CI/CD começa.
+
+* telegram_entry: woltsu/telegram@0.0.9: Notifica se algum job falhou ou passou.
+ 
+É necessário configurar algumas variáveis de ambiente no CircleCi, como TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_TOKEN, informações sobre criação de bots no telegram podem ser achadas na [documentação oficial](https://core.telegram.org/bots).
 
