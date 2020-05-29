@@ -7,7 +7,10 @@ O arquivo de configuração do projeto se encontra dentro da pasta .circleci/con
 
 ![CircleCI](https://avatars3.githubusercontent.com/u/1231870?s=280&v=4)
 ## SonarCloud
+O SonarCloud é um serviço em nuvem oferecido pela SonarSource e baseado no SonarQube. O SonarQube é uma plataforma open source amplamente adotada para inspecionar continuamente a qualidade do código-fonte e detectar bugs, vulnerabilidades e "code smells" em mais de 20 linguagens de programção.
 
+O SonarCloud lê métricas do código fonte da aplicação enviadas para o serviço para montar um painel para expor as métricas daquele código e através de um mínimo aceitável (Quality Gates) ele te diz onde estão possíveis bugs, "code smells" e outras variáveis
+![SonarCloud](https://ibb.co/Tw5RLkp)
 ## Testes unitários
 
 ## CI
