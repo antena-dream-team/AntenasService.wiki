@@ -20,9 +20,9 @@ podem ser encontrados em sua [documentação oficial](https://sonarcloud.io/docu
 ## Testes unitários
 Teste unitário, basicamente é o teste da menor parte estável de um programa, e serve para garantir que aquele trecho de código sempre esteja funcionando como esperado. Em linguagens orientadas a objetos, essa menor parte do código pode ser um método de uma classe. Sendo assim, os testes unitários são aplicados a esses métodos, a partir da criação da classe de testes.
 
-Para auxiliar os testes neste projeto, foi utilizado a ferramenta Mockito, que é um framework de mocking para uso em testes de unidade na linguagem Java. Ele possui uma API clara e simples. A curva de aprendizado é suave e ele possui uma documentação bastante útil.
+Para auxiliar os testes neste projeto, foi utilizado a ferramenta Mockito, que é um framework de mocking para uso em testes de unidade na linguagem Java. Ele possui uma API clara e simples, a curva de aprendizado é pequena e ele possui uma documentação bastante útil.
 
-Mock é como um objeto criado em tempo de execução, que devolve respostas pré-configuradas. Eles não são obrigatórios (ou mesmo desejados) em todas as circunstâncias; mocks são úteis em situações em que o código que desejamos testar possui dependências de outros objetos (outras classes da nossa aplicação, interfaces de terceiros, etc), e os detalhes dessas dependências não são importantes para o teste em questão. Queremos testar apenas o nosso código, e não depender do comportamento de outros objetos ou recursos de infraestrutura.
+Mock é como um objeto criado em tempo de execução, que devolve respostas pré-configuradas. Mocks não são obrigatórios (ou mesmo desejados) em todas as circunstâncias, e são úteis em situações em que o código que desejamos testar possui dependências de outros objetos (outras classes da nossa aplicação, interfaces de terceiros, etc), e os detalhes dessas dependências não são importantes para o teste em questão. Queremos testar apenas o nosso código, e não depender do comportamento de outros objetos ou recursos de infraestrutura.
 
 ## CI
 No continuous Integration CircleCI realiza o build a cada commit na master, para cada alteração feita na branch default (master), o pipeline:
